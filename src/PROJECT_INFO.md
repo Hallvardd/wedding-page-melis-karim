@@ -131,7 +131,7 @@ date: '08.08.2026'
 ### Venue
 **Siegelsbacher Mühle**
 - Adresse: Grundmühle 1, 74936 Siegelsbach
-- Telefon: +49 7264 921384
+- Telefon: +49 (0)7264 1744
 - E-Mail: info@siegelsbacher-muehle.de
 
 ### Hotels (4 Empfehlungen)
